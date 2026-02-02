@@ -1,0 +1,9 @@
+{
+  "name": "calculator",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd minicalculator/my-react-app && npm run dev",
+    "build": "cd minicalculator/my-react-app && npm run build",
+    "preview": "cd minicalculator/my-react-app && npm run preview"
+  }
+}

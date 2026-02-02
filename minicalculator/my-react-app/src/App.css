@@ -1,0 +1,147 @@
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.calculator {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.input-section {
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.buttons-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 15px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-add {
+  background: #51cf66;
+}
+
+.btn-add:hover {
+  background: #40c057;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(81, 207, 102, 0.3);
+}
+
+.btn-subtract {
+  background: #ff6b6b;
+}
+
+.btn-subtract:hover {
+  background: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+}
+
+.btn-multiply {
+  background: #4ecdc4;
+}
+
+.btn-multiply:hover {
+  background: #45b7ad;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(78, 205, 196, 0.3);
+}
+
+.btn-divide {
+  background: #ffa94d;
+}
+
+.btn-divide:hover {
+  background: #ff922b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 169, 77, 0.3);
+}
+
+.result-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.result-section h2 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.result-value {
+  color: #667eea;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.btn-clear {
+  width: 100%;
+  padding: 15px;
+  background: #868e96;
+  font-size: 1rem;
+}
+
+.btn-clear:hover {
+  background: #748087;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(134, 142, 150, 0.3);
+}
